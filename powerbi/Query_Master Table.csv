@@ -1,0 +1,7 @@
+﻿"QueryID,QueryName,Description,QueryType,Enabled"
+"1,Compare Projects,Compare selected projects,COMPARE_PROJECT,Yes"
+"2,Compare Tags,Compare two or more tags,COMPARE_TAG,Yes"
+"3,Weight Difference,Show weight differences,WEIGHT_DIFF,Yes"
+"4,Cost Difference,Show cost differences,COST_DIFF,Yes"
+"5,Highest Erection Weight,Find project with max erection weight,MAX_ER_WEIGHT,Yes"
+"6,Maximum Paint Area Exchanger,Find exchanger with max paint area,MAX_PAINT_AREA,Yes"
